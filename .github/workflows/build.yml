@@ -2226,20 +2226,20 @@ jobs:
           '
           rm app/src/main/assets/index.template.html
 
-      - name: Gerar ícones
+      - name: Generate launcher and splash icons
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq imagemagick
+          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends imagemagick
           for d in mdpi:48 hdpi:72 xhdpi:96 xxhdpi:144 xxxhdpi:192; do
             dir="app/src/main/res/mipmap-${d%%:*}"
             size="${d##*:}"
             mkdir -p "$dir"
-            convert icon.png -resize ${size}x${size} "$dir/ic_launcher.png"
+            convert icon.png -resize "${size}x${size}" -strip "$dir/ic_launcher.png"
           done
+
           mkdir -p app/src/main/res/drawable-nodpi
-          SRC=icon.png
-          if [ -f splash.png ]; then SRC=splash.png; fi
-          convert "$SRC" -resize 512x512 app/src/main/res/drawable-nodpi/splash_logo.png
+          SRC="icon.png"
+          [ -f "splash.png" ] && SRC="splash.png"
+          convert "$SRC" -resize "512x512" -strip app/src/main/res/drawable-nodpi/splash_logo.png
 
       - name: Compilar
         run: |
