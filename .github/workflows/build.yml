@@ -69,8 +69,8 @@ jobs:
                   applicationId = "com.weslei.rotapro"
                   minSdk = 29
                   targetSdk = 34
-                  versionCode = 3
-                  versionName = "3.0"
+                  versionCode = 4
+                  versionName = "3.1"
               }
               compileOptions {
                   sourceCompatibility = JavaVersion.VERSION_17
@@ -404,20 +404,20 @@ jobs:
           .dock .btn{height:52px}
           .btn.alt{background:var(--s2);color:var(--tx)}
           #home .btn.alt{margin-top:12px}
-          #mapscreen{--b:#2f6df6;--bs:#e8f0fe;--ink:#1c1b1f;--mut:#5f6368;--ln:#e6e8ec;--fill:#f3f4f6;--red:#d93025;--grn:#1e8e3e;position:fixed;inset:0;z-index:30;background:#eef0f3;color:var(--ink)}
+          #mapscreen{--b:#6ff7a0;--bs:#143322;--ink:#eef5ef;--mut:#98a59a;--ln:#29302a;--fill:#1b201c;--red:#ff8a76;--grn:#6ff7a0;position:fixed;inset:0;z-index:30;background:#0d0e0d;color:var(--ink)}
           #map{position:absolute;inset:0}
           #draw{position:absolute;inset:0;width:100%;height:100%;z-index:6;touch-action:none;cursor:crosshair}
           #mapscreen:not([hidden]) ~ .toast{top:calc(68px + env(safe-area-inset-top,0px));bottom:auto}
           #mapscreen[data-ui="nav"] ~ .toast{top:auto;bottom:calc(280px + env(safe-area-inset-bottom,0px))}
-          .mback{position:absolute;z-index:7;left:14px;top:calc(12px + env(safe-area-inset-top,0px));width:44px;height:44px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;box-shadow:0 2px 10px rgba(0,0,0,.28)}
+          .mback{position:absolute;z-index:7;left:14px;top:calc(12px + env(safe-area-inset-top,0px));width:44px;height:44px;border-radius:50%;background:#131613;color:var(--ink);display:grid;place-items:center;box-shadow:0 2px 10px rgba(0,0,0,.28)}
           .mback svg{width:20px;height:20px}
           .cpin{position:absolute;z-index:4;left:50%;top:calc(50% - 18px);width:34px;height:44px;margin-left:-17px;margin-top:-44px;pointer-events:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.3))}
           .cpin svg{width:100%;height:100%}
 
-          .sheet{position:absolute;z-index:5;left:0;right:0;bottom:0;display:flex;flex-direction:column;background:#fff;border-radius:24px 24px 0 0;box-shadow:0 -4px 24px rgba(0,0,0,.22);padding-bottom:env(safe-area-inset-bottom,0px);transition:height .22s ease}
+          .sheet{position:absolute;z-index:5;left:0;right:0;bottom:0;display:flex;flex-direction:column;background:#131613;border-radius:24px 24px 0 0;box-shadow:0 -4px 24px rgba(0,0,0,.22);padding-bottom:env(safe-area-inset-bottom,0px);transition:height .22s ease}
           .sheet.mid{height:48vh}
           .grab{flex:none;display:grid;place-items:center;height:26px;width:100%;touch-action:none}
-          .grab i{width:42px;height:4px;border-radius:2px;background:#cfd3d9}
+          .grab i{width:42px;height:4px;border-radius:2px;background:#3a433b}
           .sbar{flex:none;display:flex;align-items:center;gap:10px;padding:0 16px 10px}
           .srch{flex:1;min-width:0;display:flex;align-items:center;gap:10px;height:48px;padding:0 14px;border-radius:16px;background:var(--fill);color:var(--mut)}
           .srch svg{width:18px;height:18px;flex:none}
@@ -429,19 +429,19 @@ jobs:
           .lmeta{margin:2px 0 0;font-size:.95rem;color:var(--mut)}
           .lcity{margin:2px 0 12px;font-size:1.7rem;font-weight:650;letter-spacing:-.02em}
           .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
-          .chp{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 15px;border-radius:12px;background:#fff;box-shadow:inset 0 0 0 1px var(--ln);font-size:.92rem;font-weight:500;color:var(--ink)}
-          .chp.pri{background:var(--b);color:#fff;box-shadow:none}
+          .chp{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 15px;border-radius:12px;background:#131613;box-shadow:inset 0 0 0 1px var(--ln);font-size:.92rem;font-weight:500;color:var(--ink)}
+          .chp.pri{background:var(--b);color:#07150b;box-shadow:none}
           .stat{margin:0 0 10px;color:var(--b);font-size:.92rem}
           .save{margin:0 0 8px;color:var(--mut);font-size:.86rem}
           .rl{list-style:none;margin:0;padding:0}
           .ri{position:relative;display:grid;grid-template-columns:34px 1fr;column-gap:12px}
-          .ri::before{content:"";position:absolute;left:16px;top:0;bottom:0;width:2px;background:#d6e2fd}
+          .ri::before{content:"";position:absolute;left:16px;top:0;bottom:0;width:2px;background:#25452f}
           .ri:first-child::before{top:26px}
           .ri:last-child::before{bottom:calc(100% - 26px)}
-          .rn{position:relative;z-index:1;justify-self:center;margin-top:14px;display:grid;place-items:center;min-width:26px;height:26px;border-radius:8px;background:#fff;color:var(--b);font-weight:650;font-size:.9rem;font-variant-numeric:tabular-nums;box-shadow:inset 0 0 0 2px var(--b)}
-          .ri.next .rn{background:var(--b);color:#fff}
-          .ri.ok .rn{background:#e6f4ea;color:var(--grn);box-shadow:inset 0 0 0 2px var(--grn)}
-          .ri.fail .rn{background:#fce8e6;color:var(--red);box-shadow:inset 0 0 0 2px var(--red)}
+          .rn{position:relative;z-index:1;justify-self:center;margin-top:14px;display:grid;place-items:center;min-width:26px;height:26px;border-radius:8px;background:#131613;color:var(--b);font-weight:650;font-size:.9rem;font-variant-numeric:tabular-nums;box-shadow:inset 0 0 0 2px var(--b)}
+          .ri.next .rn{background:var(--b);color:#07150b}
+          .ri.ok .rn{background:#143322;color:var(--grn);box-shadow:inset 0 0 0 2px var(--grn)}
+          .ri.fail .rn{background:#3a1d19;color:var(--red);box-shadow:inset 0 0 0 2px var(--red)}
           .ri.home .rn{box-shadow:none;background:none;color:var(--b)}
           .ri.home .rn svg{width:24px;height:24px}
           .rrow{display:block;width:100%;text-align:left;padding:12px 0 14px;min-height:60px}
@@ -452,21 +452,21 @@ jobs:
           .sub .warn{color:var(--red)}
           .nt{display:block;margin-top:3px;color:var(--mut);font-size:.86rem;font-style:italic}
           .ri.ok .addr,.ri.fail .addr{color:var(--mut)}
-          .miss{margin-top:14px;padding:12px 14px;border-radius:14px;background:#fce8e6;color:var(--red);font-size:.9rem}
+          .miss{margin-top:14px;padding:12px 14px;border-radius:14px;background:#3a1d19;color:var(--red);font-size:.9rem}
           .sres-h{margin:4px 0 6px;color:var(--mut);font-size:.82rem;text-transform:uppercase;letter-spacing:.04em}
           .sr{display:block;width:100%;text-align:left;padding:12px 0;border-bottom:1px solid var(--ln)}
           .sr b{display:block;font-weight:600}.sr small{color:var(--mut)}
           .sr.plus b{color:var(--b)}
 
-          .pin{min-width:30px;height:28px;padding:0 7px;border-radius:9px;background:#fff;border:2px solid var(--b);color:var(--b);font:700 13px var(--font);display:grid;place-items:center;box-shadow:0 2px 6px rgba(0,0,0,.28);cursor:pointer}
+          .pin{min-width:30px;height:28px;padding:0 7px;border-radius:9px;background:#131613;border:2px solid var(--b);color:var(--b);font:700 13px var(--font);display:grid;place-items:center;box-shadow:0 2px 6px rgba(0,0,0,.28);cursor:pointer}
           .pin::after{content:"";position:absolute;left:50%;bottom:-6px;width:8px;height:8px;background:inherit;border:inherit;border-top:0;border-left:0;transform:translateX(-50%) rotate(45deg)}
-          .pin.next{background:var(--b);color:#fff}
-          .pin.ok{border-color:var(--grn);color:var(--grn);background:#e6f4ea}
-          .pin.fail{border-color:var(--red);color:var(--red);background:#fce8e6}
+          .pin.next{background:var(--b);color:#07150b}
+          .pin.ok{border-color:var(--grn);color:var(--grn);background:#143322}
+          .pin.fail{border-color:var(--red);color:var(--red);background:#3a1d19}
           .pin.grp{box-shadow:0 0 0 3px rgba(217,48,37,.55)}
-          .pin.me{min-width:18px;width:18px;height:18px;padding:0;border-radius:50%;background:var(--b);border:3px solid #fff;box-shadow:0 0 0 6px rgba(47,109,246,.25)}
+          .pin.me{min-width:18px;width:18px;height:18px;padding:0;border-radius:50%;background:var(--b);border:3px solid #fff;box-shadow:0 0 0 6px rgba(111,247,160,.28)}
           .pin.me::after{display:none}
-          .pin.navme{min-width:44px;width:44px;height:44px;padding:0;border-radius:50%;background:#fff;border:0;box-shadow:0 3px 10px rgba(0,0,0,.35)}
+          .pin.navme{min-width:44px;width:44px;height:44px;padding:0;border-radius:50%;background:#131613;border:0;box-shadow:0 3px 10px rgba(0,0,0,.35)}
           .pin.navme::after{display:none}
           .pin.navme svg{width:26px;height:26px;color:var(--b)}
           .gbadge{min-width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;border:2px solid #fff;font:700 13px var(--font);display:grid;place-items:center}
@@ -477,8 +477,8 @@ jobs:
           .asub{margin-top:2px;color:var(--mut)}
           .pen{flex:none;width:36px;height:36px;display:grid;place-items:center;color:var(--mut)}
           .pen svg{width:20px;height:20px}
-          .bb{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:52px;border-radius:14px;background:var(--b);color:#fff!important;font-size:1.02rem;font-weight:600}
-          .bb.out{background:#fff;color:var(--b)!important;box-shadow:inset 0 0 0 1px var(--ln)}
+          .bb{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:52px;border-radius:14px;background:var(--b);color:#07150b!important;font-size:1.02rem;font-weight:600}
+          .bb.out{background:#131613;color:var(--b)!important;box-shadow:inset 0 0 0 1px var(--ln)}
           .bb svg{width:20px;height:20px}
           .bb[disabled]{opacity:.55}
 
@@ -509,26 +509,26 @@ jobs:
           .cd{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;border-top:1px solid var(--ln);font-size:.95rem}
           .cd:first-child{border-top:0}
           .cd small{display:block;color:var(--mut)}
-          .mini2{flex:none;height:34px;padding:0 13px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px var(--ln);font-size:.86rem}
+          .mini2{flex:none;height:34px;padding:0 13px;border-radius:999px;background:#131613;box-shadow:inset 0 0 0 1px var(--ln);font-size:.86rem}
           .eacts{display:flex;gap:10px;padding:8px 20px 6px}
           .eacts .bb{height:48px;font-size:.96rem}
 
           #navUI{position:absolute;inset:0;z-index:5;pointer-events:none}
           #navUI>*{pointer-events:auto}
-          .nbanner{position:absolute;left:12px;right:12px;top:calc(12px + env(safe-area-inset-top,0px));display:flex;align-items:center;gap:16px;padding:14px 18px;border-radius:22px;background:#15171c;color:#fff}
+          .nbanner{position:absolute;left:12px;right:12px;top:calc(12px + env(safe-area-inset-top,0px));display:flex;align-items:center;gap:16px;padding:14px 18px;border-radius:22px;background:#0d0e0d;color:#fff}
           .nic{flex:none;display:grid;place-items:center;width:46px;height:46px}
           .nic svg{width:46px;height:46px;color:#fff}
-          .ndist{font-size:1.02rem;color:#c7cbd4}
+          .ndist{font-size:1.02rem;color:#b5c2b7}
           .nstreet{font-size:1.5rem;font-weight:600;line-height:1.15;letter-spacing:-.01em}
-          .neta{position:absolute;right:14px;top:calc(104px + env(safe-area-inset-top,0px));display:flex;align-items:center;gap:7px;height:40px;padding:0 13px;border-radius:12px;background:#fff;color:var(--ink);font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+          .neta{position:absolute;right:14px;top:calc(104px + env(safe-area-inset-top,0px));display:flex;align-items:center;gap:7px;height:40px;padding:0 13px;border-radius:12px;background:#131613;color:var(--ink);font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,.25)}
           .neta svg{width:15px;height:15px;color:var(--ink)}
-          .nspd{position:absolute;left:14px;bottom:calc(260px + env(safe-area-inset-bottom,0px));width:68px;height:68px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.3);line-height:1.05}
+          .nspd{position:absolute;left:14px;bottom:calc(260px + env(safe-area-inset-bottom,0px));width:68px;height:68px;border-radius:50%;background:#131613;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.3);line-height:1.05}
           .nspd b{font-size:1.45rem}.nspd small{font-size:.7rem;color:var(--mut)}
           .nbtns{position:absolute;right:14px;bottom:calc(262px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:12px}
-          .nbtns button{width:54px;height:54px;border-radius:50%;background:#fff;color:var(--b);display:grid;place-items:center;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+          .nbtns button{width:54px;height:54px;border-radius:50%;background:#131613;color:var(--b);display:grid;place-items:center;box-shadow:0 2px 10px rgba(0,0,0,.3)}
           .nbtns button svg{width:24px;height:24px}
-          .nbtns button.on{background:var(--b);color:#fff}
-          .ncard{position:absolute;left:0;right:0;bottom:calc(86px + env(safe-area-inset-bottom,0px));background:#fff;border-radius:24px;box-shadow:0 -2px 18px rgba(0,0,0,.22);padding:0 16px 14px}
+          .nbtns button.on{background:var(--b);color:#07150b}
+          .ncard{position:absolute;left:0;right:0;bottom:calc(86px + env(safe-area-inset-bottom,0px));background:#131613;border-radius:24px;box-shadow:0 -2px 18px rgba(0,0,0,.22);padding:0 16px 14px}
           .naddr{margin:0 4px;font-size:1.3rem;font-weight:650;letter-spacing:-.01em}
           .nmeta{display:flex;align-items:center;gap:12px;margin:4px 4px 12px;color:var(--mut);font-size:1.02rem;flex-wrap:wrap}
           .nmeta i{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:6px;vertical-align:-1px}
@@ -548,17 +548,17 @@ jobs:
 
           #refineUI{position:absolute;inset:0;z-index:5;pointer-events:none}
           #refineUI>*{pointer-events:auto}
-          .undo{position:absolute;left:14px;bottom:calc(214px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:8px;height:44px;padding:0 16px;border-radius:12px;background:#fff;font-weight:500;box-shadow:0 2px 10px rgba(0,0,0,.28)}
+          .undo{position:absolute;left:14px;bottom:calc(214px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:8px;height:44px;padding:0 16px;border-radius:12px;background:#131613;font-weight:500;box-shadow:0 2px 10px rgba(0,0,0,.28)}
           .undo svg{width:18px;height:18px}
-          .rpanel{position:absolute;left:0;right:0;bottom:0;display:flex;flex-direction:column;gap:10px;padding:16px 16px calc(18px + env(safe-area-inset-bottom,0px));background:#fff;border-radius:24px 24px 0 0;box-shadow:0 -4px 24px rgba(0,0,0,.22)}
+          .rpanel{position:absolute;left:0;right:0;bottom:0;display:flex;flex-direction:column;gap:10px;padding:16px 16px calc(18px + env(safe-area-inset-bottom,0px));background:#131613;border-radius:24px 24px 0 0;box-shadow:0 -4px 24px rgba(0,0,0,.22)}
           .rhint{margin:0 4px 2px;color:var(--mut);font-size:.92rem}
 
           .modal{position:absolute;inset:0;z-index:60;background:rgba(0,0,0,.45);display:flex;align-items:flex-end}
-          .mcard{width:100%;max-height:86vh;overflow-y:auto;background:#fff;border-radius:24px 24px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom,0px))}
+          .mcard{width:100%;max-height:86vh;overflow-y:auto;background:#131613;border-radius:24px 24px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom,0px))}
           .mcard h4{margin:0 0 12px;font-size:1.15rem;font-weight:650}
           .mopt{display:block;width:100%;text-align:left;min-height:50px;padding:0 4px;border-bottom:1px solid var(--ln);font-size:1.02rem}
           .mopt.on{color:var(--b);font-weight:600}
-          .mcard input[type=text],.mcard input[type=time],.mcard input[type=search]{width:100%;height:50px;padding:0 14px;border-radius:12px;border:1px solid var(--ln);font:inherit;font-size:1.02rem;margin-bottom:12px;background:#fff;color:var(--ink)}
+          .mcard input[type=text],.mcard input[type=time],.mcard input[type=search]{width:100%;height:50px;padding:0 14px;border-radius:12px;border:1px solid var(--ln);font:inherit;font-size:1.02rem;margin-bottom:12px;background:#131613;color:var(--ink)}
           .mrow{display:flex;gap:10px;margin-top:6px}
           .mrow .bb{height:48px}
           .mlab{margin:8px 0 6px;color:var(--mut);font-size:.85rem}
@@ -566,10 +566,13 @@ jobs:
           .mchips button{height:40px;padding:0 15px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--ln);font-size:.95rem}
           .mchips button.on{background:var(--bs);color:var(--b);box-shadow:inset 0 0 0 1px var(--b)}
           .sumc{text-align:center}
-          .sumc .chk{width:64px;height:64px;margin:6px auto 12px;border-radius:50%;background:#c8f0d3;color:var(--grn);display:grid;place-items:center;font-size:1.9rem;font-weight:700}
+          .sumc .chk{width:64px;height:64px;margin:6px auto 12px;border-radius:50%;background:#143322;color:var(--grn);display:grid;place-items:center;font-size:1.9rem;font-weight:700}
           .sumc h3{margin:0;font-size:1.4rem}
           .sumc .t{margin:2px 0 14px;color:var(--mut)}
-          .sumc .saved{margin:0 0 16px;padding:14px;border-radius:14px;background:#fdf6e3}
+          .sumc .saved{margin:0 0 16px;padding:14px;border-radius:14px;background:#1b201c}
+          #mapscreen[data-ui="nav"] .pin:not(.next):not(.navme){display:none}
+          .nbanner{border:1px solid var(--b)}
+          #ego{margin:8px 20px 0;width:calc(100% - 40px)}
           </style>
           <link rel="stylesheet" href="maplibre-gl.css">
           </head>
@@ -643,7 +646,7 @@ jobs:
           <section id="mapscreen" hidden>
             <div id="map"></div>
             <canvas id="draw" hidden></canvas>
-            <div id="centerPin" class="cpin" hidden><svg viewBox="0 0 24 32" aria-hidden="true"><path d="M12 1C6 1 2 5.4 2 11c0 7.5 10 19 10 19s10-11.5 10-19C22 5.4 18 1 12 1Z" fill="#2f6df6" stroke="#fff" stroke-width="2"/><circle cx="12" cy="11" r="4" fill="#fff"/></svg></div>
+            <div id="centerPin" class="cpin" hidden><svg viewBox="0 0 24 32" aria-hidden="true"><path d="M12 1C6 1 2 5.4 2 11c0 7.5 10 19 10 19s10-11.5 10-19C22 5.4 18 1 12 1Z" fill="#6ff7a0" stroke="#fff" stroke-width="2"/><circle cx="12" cy="11" r="4" fill="#fff"/></svg></div>
             <button class="mback" id="mback" type="button" aria-label="Voltar"><svg viewBox="0 0 20 20" fill="none"><path d="M12 4 6 10l6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 
             <!-- lista (Otimize) -->
@@ -697,6 +700,7 @@ jobs:
                   <button class="erow" data-act="addr" type="button"><svg viewBox="0 0 20 20" fill="none"><circle cx="9" cy="9" r="5.5" stroke="currentColor" stroke-width="1.6"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="lab">Mudar endereço</span><svg class="chev" viewBox="0 0 20 20" fill="none"><path d="m8 4 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
                   <button class="erow" data-act="dup" type="button"><svg viewBox="0 0 20 20" fill="none"><rect x="3" y="5" width="11" height="10" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 8v4m-2-2h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="lab">Duplicar parada</span><svg class="chev" viewBox="0 0 20 20" fill="none"><path d="m8 4 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
                   <div class="ecodes" id="ecodes"></div>
+                  <button class="bb" id="ego" type="button">Ir até esta parada</button>
                   <div class="eacts"><button class="bb" data-act="ok" id="eok" type="button">Entregue</button><button class="bb out" data-act="fail" id="efail" type="button">Não entregue</button></div>
                   <button class="erow red" data-act="del" type="button"><span class="lab">Excluir parada</span></button>
                 </div>
@@ -1222,11 +1226,11 @@ jobs:
           (function () {
             'use strict';
             var $ = function (id) { return document.getElementById(id); };
-            var STYLE = 'https://tiles.openfreemap.org/styles/liberty';
+            var STYLE = 'https://tiles.openfreemap.org/styles/positron';
             var CK = 'rota_geo_v1', SK = 'rota_run_v2';
             var map = null, mapReady = false, pins = [], mePin = null, grpMarks = [], grpFeat = [], navMe = null;
             var R = null, busy = false, ui = 'list', prevUi = 'list', N = null, lastPos = null, editI = -1, editSnap = '';
-            var addSel = null, addFixed = false, addT = null, srT = null, saveT = null, uidN = 0, sRemote = [], drawing = false, overview = false, tilt = true;
+            var addSel = null, addFixed = false, addT = null, srT = null, saveT = null, uidN = 0, sRemote = [], drawing = false, overview = false, tilt = false;
 
             /* ================= utilidades ================= */
             function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -1516,27 +1520,44 @@ jobs:
             function ensureMap(cb) {
               if (map) { cb(); return; }
               if (typeof maplibregl === 'undefined') { toast('Não consegui carregar o mapa.'); return; }
-              map = new maplibregl.Map({ container: 'map', style: STYLE, center: [-46.63, -23.55], zoom: 11, attributionControl: false });
+              map = new maplibregl.Map({ container: 'map', style: STYLE, center: [-46.63, -23.55], zoom: 11, attributionControl: false, fadeDuration: 0, pixelRatio: Math.min(window.devicePixelRatio || 1, 1.5), maxPitch: 45 });
               map.addControl(new maplibregl.AttributionControl({ compact: true }));
               map.on('load', function () {
+                pintar();
                 map.addSource('rota', { type: 'geojson', data: EMPTY });
-                map.addLayer({ id: 'rota-borda', type: 'line', source: 'rota', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#ffffff', 'line-width': 9 } });
-                map.addLayer({ id: 'rota-linha', type: 'line', source: 'rota', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#2f6df6', 'line-width': 5 } });
+                map.addLayer({ id: 'rota-borda', type: 'line', source: 'rota', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#07150b', 'line-width': 9 } });
+                map.addLayer({ id: 'rota-linha', type: 'line', source: 'rota', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#6ff7a0', 'line-width': 5 } });
                 map.addSource('nav', { type: 'geojson', data: EMPTY });
-                map.addLayer({ id: 'nav-borda', type: 'line', source: 'nav', layout: { 'line-cap': 'round', 'line-join': 'round', visibility: 'none' }, paint: { 'line-color': '#ffffff', 'line-width': 13 } });
-                map.addLayer({ id: 'nav-linha', type: 'line', source: 'nav', layout: { 'line-cap': 'round', 'line-join': 'round', visibility: 'none' }, paint: { 'line-color': '#2f6df6', 'line-width': 8 } });
+                map.addLayer({ id: 'nav-borda', type: 'line', source: 'nav', layout: { 'line-cap': 'round', 'line-join': 'round', visibility: 'none' }, paint: { 'line-color': '#07150b', 'line-width': 13 } });
+                map.addLayer({ id: 'nav-linha', type: 'line', source: 'nav', layout: { 'line-cap': 'round', 'line-join': 'round', visibility: 'none' }, paint: { 'line-color': '#6ff7a0', 'line-width': 8 } });
                 map.addSource('grp', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
                 map.addLayer({ id: 'grp-linha', type: 'line', source: 'grp', paint: { 'line-color': '#d93025', 'line-width': 3.5 } });
                 mapReady = true; cb();
+                if (N) { setRouteVis(false); desenhaNav(); }
               });
               map.on('error', function () { if (!mapReady) toast('Não consegui carregar o mapa. Confira a internet.'); });
               map.on('dragstart', function () { addFixed = false; if (N) { N.follow = false; $('nrecenter').classList.remove('on'); } });
               map.on('moveend', function () { if (ui === 'add' && !addFixed) { clearTimeout(addT); addT = setTimeout(addLocate, 450); } });
             }
+            function pintar() {
+              map.getStyle().layers.forEach(function (l) {
+                try {
+                  var id = l.id;
+                  if (l.type === 'background') map.setPaintProperty(id, 'background-color', '#0f1410');
+                  else if (l.type === 'fill-extrusion') map.setLayoutProperty(id, 'visibility', 'none');
+                  else if (l.type === 'fill') map.setPaintProperty(id, 'fill-color', /water/.test(id) ? '#0a2430' : /park|wood|grass|landcover/.test(id) ? '#13261a' : '#151b16');
+                  else if (l.type === 'line') map.setPaintProperty(id, 'line-color', /water/.test(id) ? '#0a2430' : /motorway|trunk|primary|major/.test(id) ? '#46604d' : '#2c3a30');
+                  else if (l.type === 'symbol') { map.setPaintProperty(id, 'text-color', '#b9c9bc'); map.setPaintProperty(id, 'text-halo-color', '#0d0e0d'); }
+                } catch (e) { }
+              });
+            }
+            function desenhaNav() {
+              if (mapReady && N) map.getSource('nav').setData({ type: 'Feature', geometry: { type: 'LineString', coordinates: N.coords } });
+            }
             function pinClass(i) {
               var s = R.stops[i], c = 'pin';
               if (s.status === 'ok') c += ' ok'; else if (s.status === 'fail') c += ' fail';
-              else if (i === nextIndex()) c += ' next';
+              else if (i === (N ? N.i : nextIndex())) c += ' next';
               if (inGroup(s)) c += ' grp';
               return c;
             }
@@ -1627,7 +1648,7 @@ jobs:
               else if (R.approx) { sv.hidden = false; sv.textContent = 'Sem internet pro traçado: tempos e km são estimativas.'; }
               else sv.hidden = true;
               $('cXls').hidden = !data();
-              var home = '<li class="ri home"><span class="rn"><svg viewBox="0 0 24 24" fill="#2f6df6"><path d="M12 3 3 11h2.5v9h5v-6h3v6h5v-9H21L12 3Z"/></svg></span><button class="rrow" type="button" data-start="1"><span class="rt"><span class="addr">' + (R.start && R.start.gps ? 'Sua localização' : 'Início') + '</span><span class="tm">' + fmtTime(R.t0 || Date.now()) + '</span></span><span class="sub">Ponto de partida</span></button></li>';
+              var home = '<li class="ri home"><span class="rn"><svg viewBox="0 0 24 24" fill="#6ff7a0"><path d="M12 3 3 11h2.5v9h5v-6h3v6h5v-9H21L12 3Z"/></svg></span><button class="rrow" type="button" data-start="1"><span class="rt"><span class="addr">' + (R.start && R.start.gps ? 'Sua localização' : 'Início') + '</span><span class="tm">' + fmtTime(R.t0 || Date.now()) + '</span></span><span class="sub">Ponto de partida</span></button></li>';
               $('rlist').innerHTML = home + R.stops.map(function (s, i) {
                 var cls = 'ri' + (s.status ? ' ' + s.status : '') + (i === nx ? ' next' : '');
                 var label = s.status === 'ok' ? '✓' : (s.status === 'fail' ? '✕' : String(i + 1));
@@ -1930,13 +1951,18 @@ jobs:
               setUi('nav'); awake(true); overview = false; $('nrecenter').classList.add('on');
               if (mapReady) { setRouteVis(false); map.getSource('nav').setData(EMPTY); }
               renderNav();
+              updatePins();
+              if (!lastPos) {
+                var eu = N;
+                navigator.geolocation.getCurrentPosition(function (p) { if (N === eu && !lastPos) onPos(p); }, function () { }, { enableHighAccuracy: false, timeout: 6000, maximumAge: 120000 });
+              }
               N.watch = navigator.geolocation.watchPosition(onPos, function () { if (N && !N.errShown && !lastPos) { N.errShown = true; toast('Não consegui sua localização. Ative o GPS.'); } }, { enableHighAccuracy: true, maximumAge: 1000, timeout: 20000 });
-              if (lastPos) fetchLeg();
+              if (lastPos) { onPos({ coords: { latitude: lastPos.lat, longitude: lastPos.lon, heading: lastPos.hd, speed: 0 } }); }
             }
             function stopNav(quiet) {
               if (!N) return;
               try { navigator.geolocation.clearWatch(N.watch); } catch (e) { }
-              N = null; awake(false);
+              N = null; awake(false); updatePins();
               if (navMe) { navMe.remove(); navMe = null; }
               if (mapReady) { setRouteVis(true); map.easeTo({ pitch: 0, bearing: 0, duration: 400 }); }
               if (!quiet) { setUi('list'); drawList(); drawMap(true); }
@@ -1949,9 +1975,10 @@ jobs:
               if (mapReady) {
                 if (!navMe) { var el = document.createElement('div'); el.className = 'pin navme'; el.innerHTML = '<svg viewBox="0 0 20 20"><path d="M10 2.5 15.5 16 10 13 4.5 16 10 2.5Z" fill="currentColor"/></svg>'; navMe = new maplibregl.Marker({ element: el, anchor: 'center' }).addTo(map); }
                 navMe.setLngLat([lastPos.lon, lastPos.lat]);
-                if (N.follow && !overview) map.easeTo({ center: [lastPos.lon, lastPos.lat], bearing: lastPos.hd || 0, pitch: tilt ? 50 : 0, zoom: 17, offset: [0, 140], duration: 900 });
+                var agora = Date.now();
+                if (N.follow && !overview && agora - (N.cam || 0) > 1500 && (!N.cam || !prev || hv(prev, lastPos) > 3)) { N.cam = agora; map.easeTo({ center: [lastPos.lon, lastPos.lat], bearing: lastPos.hd || 0, pitch: tilt ? 45 : 0, zoom: 17, offset: [0, 140], duration: 500 }); }
               }
-              if (!N.steps.length && !N.coords.length) { if (!N.fetching) fetchLeg(); }
+              if (!N.coords.length || (N.falhou && Date.now() - N.lastFetch > 20000)) { fetchLeg(); }
               else {
                 var d = distToLine(lastPos, N.coords);
                 if (d > 60) N.off++; else N.off = 0;
@@ -1961,19 +1988,30 @@ jobs:
             }
             async function fetchLeg() {
               if (!N || !lastPos || N.fetching) return;
-              N.fetching = true; N.lastFetch = Date.now();
-              var s = R.stops[N.i];
-              try {
-                var j = await getJson('https://router.project-osrm.org/route/v1/driving/' + lastPos.lon.toFixed(6) + ',' + lastPos.lat.toFixed(6) + ';' + s.glon.toFixed(6) + ',' + s.glat.toFixed(6) + '?overview=full&geometries=geojson&steps=true', 15000);
-                var rt = j.routes[0];
-                N.coords = rt.geometry.coordinates; N.dist = rt.distance; N.dur = rt.duration; N.steps = rt.legs[0].steps || []; N.si = 0; N.off = 0;
-              } catch (e) {
-                var dd = hv(lastPos, { lat: s.glat, lon: s.glon }) * 1.35;
-                N.coords = [[lastPos.lon, lastPos.lat], [s.glon, s.glat]]; N.dist = dd; N.dur = dd / (25 / 3.6); N.steps = [];
+              var nav = N, alvo = nav.i, s = R.stops[alvo], de = lastPos;
+              if (!s || s.glat == null) { toast('Parada sem localização'); return; }
+              nav.fetching = true; nav.lastFetch = Date.now();
+              function reta() {
+                var dd = hv(de, { lat: s.glat, lon: s.glon }) * 1.35;
+                nav.coords = [[de.lon, de.lat], [s.glon, s.glat]]; nav.dist = dd; nav.dur = dd / (25 / 3.6); nav.steps = []; nav.si = 0;
               }
-              N.fetching = false;
-              if (mapReady && N) map.getSource('nav').setData({ type: 'Feature', geometry: { type: 'LineString', coordinates: N.coords } });
-              renderNav();
+              /* mostra uma linha reta na hora, enquanto a rota real carrega */
+              if (!nav.coords.length) { reta(); desenhaNav(); renderNav(); }
+              try {
+                var j = await getJson('https://router.project-osrm.org/route/v1/driving/' + de.lon.toFixed(6) + ',' + de.lat.toFixed(6) + ';' + s.glon.toFixed(6) + ',' + s.glat.toFixed(6) + '?overview=full&geometries=geojson&steps=true', 8000);
+                if (N !== nav || nav.i !== alvo) return;
+                var rt = j.routes[0];
+                nav.coords = rt.geometry.coordinates; nav.dist = rt.distance; nav.dur = rt.duration; nav.steps = rt.legs[0].steps || []; nav.si = 0; nav.off = 0; nav.falhou = false;
+              } catch (e) {
+                if (N !== nav || nav.i !== alvo) return;
+                if (!nav.falhou) toast('Rota demorou. Mostrando linha reta, vou tentar de novo.');
+                nav.falhou = true; reta();
+              } finally {
+                nav.fetching = false;
+                /* se a parada mudou durante o download, busca a nova */
+                if (N === nav && nav.i !== alvo) { nav.coords = []; nav.steps = []; setTimeout(fetchLeg, 0); }
+              }
+              desenhaNav(); renderNav();
             }
             function renderNav() {
               if (!N || !R) return;
@@ -2008,10 +2046,20 @@ jobs:
                 } else { rem = dT; remT = dT * 1.35 / (25 / 3.6); name = N.arrived ? 'Você chegou' : s.address; nic = arrowSvg('straight', 'straight'); dTxt = km2(dT); }
                 if (N.arrived) { name = 'Você chegou'; nic = arrowSvg('arrive'); dTxt = km2(dT); }
               } else { name = 'Procurando sinal de GPS...'; nic = arrowSvg('straight', 'straight'); dTxt = ''; }
-              $('nic').innerHTML = nic; $('ndist').textContent = dTxt; $('nstreet').textContent = name;
+              if (N.nic !== nic) { N.nic = nic; $('nic').innerHTML = nic; } $('ndist').textContent = dTxt; $('nstreet').textContent = name;
               $('ndur').textContent = fmtDur(remT);
               $('nsub').textContent = fmtTime(Date.now() + remT * 1000) + ' · ' + km2(rem);
             }
+            $('ego').addEventListener('click', function (e) {
+              e.stopPropagation();
+              var i = editI, s = R && R.stops[i];
+              if (!s) return;
+              if (s.status) { toast('Essa parada já foi finalizada'); return; }
+              if (s.glat == null) { toast('Parada sem localização'); return; }
+              editI = -1; doSave();
+              if (N) { N.i = i; N.coords = []; N.steps = []; N.si = 0; N.arrived = false; N.follow = true; N.cam = 0; setUi('nav'); updatePins(); desenhaNav(); renderNav(); fetchLeg(); }
+              else { setUi('list'); startNav(i); }
+            });
             $('nok').addEventListener('click', function () { if (N) finishStop(N.i, 'ok'); });
             $('nfail').addEventListener('click', function () { if (N) failModal(N.i); });
             $('nexit').addEventListener('click', function () { stopNav(false); });
@@ -2020,7 +2068,7 @@ jobs:
             $('nedit').addEventListener('click', function () { if (N) openEdit(N.i); });
             $('nrecenter').addEventListener('click', function () {
               if (!N) return; N.follow = true; overview = false; this.classList.add('on');
-              if (lastPos && mapReady) map.easeTo({ center: [lastPos.lon, lastPos.lat], bearing: lastPos.hd || 0, pitch: tilt ? 50 : 0, zoom: 17, offset: [0, 140], duration: 600 });
+              if (lastPos && mapReady) map.easeTo({ center: [lastPos.lon, lastPos.lat], bearing: lastPos.hd || 0, pitch: tilt ? 45 : 0, zoom: 17, offset: [0, 140], duration: 600 });
             });
             $('nlayers').addEventListener('click', function () {
               if (!N || !mapReady) return; overview = !overview; this.classList.toggle('on', overview);
