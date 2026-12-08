@@ -69,8 +69,8 @@ jobs:
                   applicationId = "com.weslei.rotapro"
                   minSdk = 29
                   targetSdk = 34
-                  versionCode = 4
-                  versionName = "3.1"
+                  versionCode = 5
+                  versionName = "3.2"
               }
               compileOptions {
                   sourceCompatibility = JavaVersion.VERSION_17
@@ -1972,12 +1972,12 @@ jobs:
               var hd = (c.heading != null && !isNaN(c.heading) && (c.speed || 0) > 1) ? c.heading : (prev ? prev.hd : 0);
               lastPos = { lat: c.latitude, lon: c.longitude, hd: hd, sp: c.speed || 0 };
               if (!N) return;
-              if (mapReady) {
-                if (!navMe) { var el = document.createElement('div'); el.className = 'pin navme'; el.innerHTML = '<svg viewBox="0 0 20 20"><path d="M10 2.5 15.5 16 10 13 4.5 16 10 2.5Z" fill="currentColor"/></svg>'; navMe = new maplibregl.Marker({ element: el, anchor: 'center' }).addTo(map); }
+              if (mapReady) try {
+                if (!navMe) { var el = document.createElement('div'); el.className = 'pin navme'; el.innerHTML = '<svg viewBox="0 0 20 20"><path d="M10 2.5 15.5 16 10 13 4.5 16 10 2.5Z" fill="currentColor"/></svg>'; navMe = new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat([lastPos.lon, lastPos.lat]).addTo(map); }
                 navMe.setLngLat([lastPos.lon, lastPos.lat]);
                 var agora = Date.now();
                 if (N.follow && !overview && agora - (N.cam || 0) > 1500 && (!N.cam || !prev || hv(prev, lastPos) > 3)) { N.cam = agora; map.easeTo({ center: [lastPos.lon, lastPos.lat], bearing: lastPos.hd || 0, pitch: tilt ? 45 : 0, zoom: 17, offset: [0, 140], duration: 500 }); }
-              }
+              } catch (e) { console.error(e); }
               if (!N.coords.length || (N.falhou && Date.now() - N.lastFetch > 20000)) { fetchLeg(); }
               else {
                 var d = distToLine(lastPos, N.coords);
